@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="Projects coming soon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#2b2b2b"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="800" height="420" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="798" height="418" rx="23" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="150" fill="#8a8a8a" font-size="22" letter-spacing="6">PROJECTS</text>
+    <text x="400" y="228" fill="#ffffff" font-size="64" font-weight="700">Coming Soon</text>
+    <rect x="360" y="262" width="80" height="3" rx="1.5" fill="#ffffff"/>
+    <text x="400" y="320" fill="#bdbdbd" font-size="22">새 프로젝트를 준비하고 있어요</text>
+  </g>
+</svg>
