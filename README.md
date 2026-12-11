@@ -44,7 +44,7 @@
 </td>
 <td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/production/#projects"><img src="assets/thumb-order.png" height="220"/></a>
-<h3>식자재 재고 · 발주 시트</h3><p>현재 재직처에서 주 2~3회, 180여 개 품목 재고를 세고 발주량을 정해 기록</p>
+<h3>식자재 재고 · 발주 시트</h3><p>현재 재직처에서 매일 180여 개 품목 재고를 세고 발주량을 정해 기록</p>
 <img src="https://img.shields.io/badge/%EC%9E%AC%EA%B3%A0%20%EA%B4%80%EB%A6%AC-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%B0%9C%EC%A3%BC-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EA%B8%B0%EB%A1%9D-3A3A3A?style=flat-square"/>
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/production/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
