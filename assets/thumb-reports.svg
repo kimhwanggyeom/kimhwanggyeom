@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480"><rect width="760" height="480" rx="22" fill="#F3F3F3"/><text x="40" y="54" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#8C8C8C">INDUSTRY REPORTS</text><svg x="80" y="76" width="600" height="340" viewBox="0 0 300 170">
+            <g fill="#fff" stroke="#0b0b0b" stroke-width="2">
+              <rect x="40" y="22" width="104" height="132"/><rect x="156" y="22" width="104" height="132"/>
+            </g>
+            <g stroke="#0b0b0b" stroke-width="2">
+              <line x1="54" y1="58" x2="130" y2="58"/><line x1="54" y1="74" x2="118" y2="74"/><line x1="54" y1="90" x2="126" y2="90"/><line x1="54" y1="106" x2="110" y2="106"/>
+              <line x1="170" y1="58" x2="246" y2="58"/><line x1="170" y1="74" x2="234" y2="74"/><line x1="170" y1="90" x2="242" y2="90"/><line x1="170" y1="106" x2="226" y2="106"/>
+            </g>
+            <g font-family="Malgun Gothic, sans-serif" font-size="12" font-weight="800" fill="#0b0b0b" text-anchor="middle">
+              <text x="92" y="42">휴니드</text><text x="208" y="42">대아티아이</text>
+            </g>
+          </svg></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480"><rect width="760" height="480" rx="22" fill="#F3F3F3"/><text x="40" y="54" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#8C8C8C">LIDAR SENSOR</text><svg x="80" y="70" width="600" height="360" viewBox="0 0 300 180">
+            <g fill="none" stroke="#0b0b0b" stroke-width="2">
+              <rect x="20" y="70" width="46" height="40" rx="6"/>
+              <rect x="236" y="38" width="40" height="104" rx="4"/>
+            </g>
+            <circle cx="66" cy="90" r="8" fill="#0b0b0b"/>
+            <g stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 5">
+              <line x1="74" y1="90" x2="236" y2="44"/><line x1="74" y1="90" x2="236" y2="67"/>
+              <line x1="74" y1="90" x2="236" y2="90"/><line x1="74" y1="90" x2="236" y2="113"/>
+              <line x1="74" y1="90" x2="236" y2="136"/>
+            </g>
+            <g font-family="Malgun Gothic, sans-serif" font-size="12" font-weight="700" fill="#0b0b0b" text-anchor="middle">
+              <text x="43" y="128">LiDAR</text><text x="256" y="160">대상물</text><text x="155" y="26">레이저 송신 → 반사 → 거리 측정</text>
+            </g>
+          </svg></svg>
