@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3a3a3a&height=220&section=header&text=Kim%20Hwanggyeom&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=%EA%B9%80%ED%99%A9%EA%B2%B8&descColor=bdbdbd&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="header banner"/>
 
 <a href="https://github.com/kimhwanggyeom">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=520&height=50&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C+%EA%B9%80%ED%99%A9%EA%B2%B8%EC%9E%85%EB%8B%88%EB%8B%A4;%EA%B0%9C%EB%B0%9C%EA%B3%BC+%EC%83%9D%EC%82%B0%EC%97%90+%EA%B4%80%EC%8B%AC%EC%9D%B4+%EB%A7%8E%EC%95%84%EC%9A%94;Welcome+to+my+GitHub!" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=24&duration=3500&pause=2000&color=FFFFFF&background=000000&center=true&vCenter=true&width=640&height=56&lines=%EC%95%BD+8%EB%85%84+%ED%98%84%EC%9E%A5%EC%97%90%EC%84%9C+%EC%A7%80%EC%BC%9C+%EC%98%A8+%EA%B8%B0%EC%A4%80%2C+%EB%81%9D%EA%B9%8C%EC%A7%80+%EC%A0%95%ED%99%95%ED%95%98%EA%B2%8C" alt="약 8년 현장에서 지켜 온 기준, 끝까지 정확하게"/>
 </a>
 
 </div>
@@ -15,8 +15,6 @@
 <h2 align="center">About Me</h2>
 
 <div align="center">
-
-### " 정해진 기준대로, 끝까지 정확하게. "
 
 안녕하세요, **김황겸**입니다.<br/>
 드론로봇공학을 전공했고, 외식·서비스 현장에서 약 8년 동안 일하며 기준을 지키는 습관을 길렀어요.<br/>
