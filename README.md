@@ -43,27 +43,17 @@
 
 <table>
   <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://kimhwanggyeom.github.io/portfolio/dev/"><img src="./assets/portfolio-dev.png" width="100%" alt="케이블 접속재 개발직 포트폴리오 미리보기"/></a>
-      <h3>케이블 접속재 개발직 포트폴리오</h3>
-      <p>강점 · 전공 프로젝트 · 경력과<br/>케이블 접속 공정 공부를 정리한 사이트</p>
+    <td align="center">
+      <a href="https://kimhwanggyeom.github.io/portfolio/"><img src="./assets/portfolio-hub.png" width="560" alt="김황겸 포트폴리오 미리보기"/></a>
+      <h3>김황겸 포트폴리오</h3>
+      <p>케이블 개발직 · 생산직 포트폴리오를<br/>한 곳에서 골라 볼 수 있는 사이트</p>
       <img src="https://img.shields.io/badge/HTML-3a3a3a?style=flat-square" alt="HTML"/>
       <img src="https://img.shields.io/badge/CSS-3a3a3a?style=flat-square" alt="CSS"/>
+      <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/GitHub%20Pages-3a3a3a?style=flat-square" alt="GitHub Pages"/>
       <br/><br/>
-      <a href="https://github.com/kimhwanggyeom/portfolio/tree/main/dev"><img src="https://img.shields.io/badge/REPO-000000?style=for-the-badge&logo=github&logoColor=white" alt="REPO"/></a>
-      <a href="https://kimhwanggyeom.github.io/portfolio/dev/"><img src="https://img.shields.io/badge/DEMO-3a3a3a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DEMO"/></a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://kimhwanggyeom.github.io/portfolio/production/"><img src="./assets/portfolio-production.png" width="100%" alt="해저 케이블 생산직 포트폴리오 미리보기"/></a>
-      <h3>해저 케이블 생산직 포트폴리오</h3>
-      <p>강점 · 현장 작업물(발주 시트) · 경력과<br/>케이블 생산 공정 공부를 정리한 사이트</p>
-      <img src="https://img.shields.io/badge/HTML-3a3a3a?style=flat-square" alt="HTML"/>
-      <img src="https://img.shields.io/badge/CSS-3a3a3a?style=flat-square" alt="CSS"/>
-      <img src="https://img.shields.io/badge/GitHub%20Pages-3a3a3a?style=flat-square" alt="GitHub Pages"/>
-      <br/><br/>
-      <a href="https://github.com/kimhwanggyeom/portfolio/tree/main/production"><img src="https://img.shields.io/badge/REPO-000000?style=for-the-badge&logo=github&logoColor=white" alt="REPO"/></a>
-      <a href="https://kimhwanggyeom.github.io/portfolio/production/"><img src="https://img.shields.io/badge/DEMO-3a3a3a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DEMO"/></a>
+      <a href="https://github.com/kimhwanggyeom/portfolio"><img src="https://img.shields.io/badge/REPO-000000?style=for-the-badge&logo=github&logoColor=white" alt="REPO"/></a>
+      <a href="https://kimhwanggyeom.github.io/portfolio/"><img src="https://img.shields.io/badge/DEMO-3a3a3a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DEMO"/></a>
     </td>
   </tr>
 </table>
