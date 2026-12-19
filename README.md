@@ -28,13 +28,24 @@
 <a href="https://kimhwanggyeom.github.io/portfolio/"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 <td align="center" width="50%" valign="top">
+<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-documents.svg" height="220"/></a>
+<h3>김황겸 이력서 · 대한전선 지원서</h3><p>이력서 · 자소서 없는 버전 · 대한전선 개발직 · 대한전선 생산직, Word 파일 4종</p>
+<img src="https://img.shields.io/badge/Resume-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/Word-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/4%20Versions-3A3A3A?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EC%9D%B4%EB%A0%A5%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EC%9D%B4%EB%A0%A5%EC%84%9C-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
+<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EC%9E%90%EC%86%8C%EC%84%9C%EC%97%86%EC%9D%8C.docx"><img src="https://img.shields.io/badge/%EC%9E%90%EC%86%8C%EC%84%9C%20%EC%97%86%EC%9D%8C-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
+<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0_%EA%B0%9C%EB%B0%9C%EC%A7%81_%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%20%EA%B0%9C%EB%B0%9C%EC%A7%81-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
+<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0_%EC%83%9D%EC%82%B0%EC%A7%81_%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%20%EC%83%9D%EC%82%B0%EC%A7%81-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="assets/thumb-capstone.jpg" height="220"/></a>
 <h3>자율주행 RC카 제작</h3><p>캡스톤디자인 II 4인 팀, Jetson Nano로 실내 트랙 20바퀴 완주 · 자료 조사 담당</p>
 <img src="https://img.shields.io/badge/Jetson%20Nano-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/DonkeyCar-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/Team%20Project-3A3A3A?style=flat-square"/>
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#study"><img src="assets/thumb-cable.svg" height="220"/></a>
 <h3>케이블 구조 · 공정 공부</h3><p>해저 케이블 8층 구조와 생산 · 접속 공정 순서를 공개 자료로 정리</p>
@@ -42,6 +53,7 @@
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#study"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/production/#projects"><img src="assets/thumb-order.png" height="220"/></a>
 <h3>식자재 재고 · 발주 시트</h3><p>현재 재직처에서 매일 180여 개 품목 재고를 세고 발주량을 정해 기록</p>
@@ -49,7 +61,6 @@
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/production/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="assets/thumb-cad.png" height="220"/></a>
 <h3>부품 형상 2D 도면</h3><p>원과 원호를 접선으로 이어 부품 외형과 안쪽 슬롯까지 직접 작도</p>
@@ -57,6 +68,7 @@
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="assets/thumb-lidar.svg" height="220"/></a>
 <h3>라이다(LiDAR) 센서 조사 · 발표</h3><p>레이저 거리 측정 원리, 고정형 · 회전형 차이, 활용 분야를 정리해 발표</p>
@@ -64,7 +76,6 @@
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="assets/thumb-python.svg" height="220"/></a>
 <h3>Python 기초 프로그래밍</h3><p>변수 · 조건문 · 반복문으로 거스름돈 계산, 배수 판별, 구간 합계 작성</p>
@@ -72,31 +83,13 @@
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-<td align="center" width="50%" valign="top">
+</tr><tr>
+<td align="center" colspan="2" valign="top">
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="assets/thumb-reports.svg" height="220"/></a>
 <h3>기업 현황 조사 보고서 2건</h3><p>방산 · 통신(휴니드)과 철도신호(대아티아이) 기업의 개요 · 연혁 · 주요 사업 조사</p>
 <img src="https://img.shields.io/badge/%EC%82%B0%EC%97%85%20%EC%A1%B0%EC%82%AC-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EB%B3%B4%EA%B3%A0%EC%84%9C-3A3A3A?style=flat-square"/>
 <br/><br/>
 <a href="https://kimhwanggyeom.github.io/portfolio/dev/#projects"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-</td>
-</tr><tr>
-<td align="center" width="50%" valign="top">
-<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%A7%80%EC%9B%90%EC%84%9C"><img src="assets/thumb-application.svg" height="220"/></a>
-<h3>대한전선 입사지원서</h3><p>개발직(기기개발팀 · HVDC TF) · 생산직(해저생산팀) 자사양식 지원서, Word · PDF</p>
-<img src="https://img.shields.io/badge/Application-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/Word-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/PDF-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/2%20Versions-3A3A3A?style=flat-square"/>
-<br/><br/>
-<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%A7%80%EC%9B%90%EC%84%9C"><img src="https://img.shields.io/badge/Folder-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%A7%80%EC%9B%90%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0_%EA%B0%9C%EB%B0%9C%EC%A7%81_%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%EC%A7%81-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%A7%80%EC%9B%90%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0_%EC%83%9D%EC%82%B0%EC%A7%81_%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EC%83%9D%EC%82%B0%EC%A7%81-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-</td>
-<td align="center" width="50%" valign="top">
-<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-resume.svg" height="220"/></a>
-<h3>외식 · 생산직 공통 이력서</h3><p>자기소개 4줄 버전 · 자소서 없는 버전, Word 파일 2종</p>
-<img src="https://img.shields.io/badge/Resume-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/Word-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/2%20Versions-3A3A3A?style=flat-square"/>
-<br/><br/>
-<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EA%B3%B5%ED%86%B5.docx"><img src="https://img.shields.io/badge/%EA%B3%B5%ED%86%B5-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EA%B3%B5%ED%86%B5_%EC%9E%90%EC%86%8C%EC%84%9C%EC%97%86%EC%9D%8C.docx"><img src="https://img.shields.io/badge/%EC%9E%90%EC%86%8C%EC%84%9C%20%EC%97%86%EC%9D%8C-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
 </td>
 </tr>
 </table>
