@@ -28,15 +28,11 @@
 <a href="https://kimhwanggyeom.github.io/portfolio/"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 <td align="center" width="50%" valign="top">
-<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-job-resume.svg" height="220"/></a>
-<h3>외식 · 생산 · 개발직 이력서</h3><p>이력서 · 자소서 없는 버전 · 대한전선 개발직 · 대한전선 생산직, Word 파일 4종</p>
-<img src="https://img.shields.io/badge/Resume-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/Word-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/4%20Versions-3A3A3A?style=flat-square"/>
+<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-resume-3types.svg" height="220"/></a>
+<h3>외식 · 생산 · 개발직 이력서</h3><p>외식 · 생산직 · 개발직, 직무에 맞춘 이력서 (파일 준비 중)</p>
+<img src="https://img.shields.io/badge/Resume-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%99%B8%EC%8B%9D-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%83%9D%EC%82%B0%EC%A7%81-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%EC%A7%81-3A3A3A?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EC%9D%B4%EB%A0%A5%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EC%9D%B4%EB%A0%A5%EC%84%9C-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EC%9E%90%EC%86%8C%EC%84%9C%EC%97%86%EC%9D%8C.docx"><img src="https://img.shields.io/badge/%EC%9E%90%EC%86%8C%EC%84%9C%20%EC%97%86%EC%9D%8C-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0_%EA%B0%9C%EB%B0%9C%EC%A7%81_%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%20%EA%B0%9C%EB%B0%9C%EC%A7%81-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-<a href="https://raw.githubusercontent.com/kimhwanggyeom/kimhwanggyeom/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EA%B9%80%ED%99%A9%EA%B2%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0_%EC%83%9D%EC%82%B0%EC%A7%81_%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.docx"><img src="https://img.shields.io/badge/%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%20%EC%83%9D%EC%82%B0%EC%A7%81-3A3A3A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
 </td>
 </tr><tr>
 <td align="center" width="50%" valign="top">
