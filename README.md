@@ -29,7 +29,7 @@
 </td>
 <td align="center" width="50%" valign="top">
 <a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-resume-3types.svg" height="220"/></a>
-<h3>외식 · 생산 · 개발직 이력서</h3><p>외식 · 생산직 · 개발직, 직무에 맞춘 이력서 (파일 준비 중)</p>
+<h3>외식 · 생산 · 개발직 이력서</h3><p>외식 · 생산직 · 개발직, 직무에 맞춘 이력서</p>
 <img src="https://img.shields.io/badge/Resume-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%99%B8%EC%8B%9D-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%83%9D%EC%82%B0%EC%A7%81-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%EC%A7%81-3A3A3A?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
