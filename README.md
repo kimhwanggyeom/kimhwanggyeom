@@ -28,8 +28,8 @@
 <a href="https://kimhwanggyeom.github.io/portfolio/"><img src="https://img.shields.io/badge/Demo-3A3A3A?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 <td align="center" width="50%" valign="top">
-<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-documents.svg" height="220"/></a>
-<h3>김황겸 이력서 · 대한전선 지원서</h3><p>이력서 · 자소서 없는 버전 · 대한전선 개발직 · 대한전선 생산직, Word 파일 4종</p>
+<a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/thumb-job-resume.svg" height="220"/></a>
+<h3>외식 · 생산 · 개발직 이력서</h3><p>이력서 · 자소서 없는 버전 · 대한전선 개발직 · 대한전선 생산직, Word 파일 4종</p>
 <img src="https://img.shields.io/badge/Resume-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/Word-3A3A3A?style=flat-square"/> <img src="https://img.shields.io/badge/4%20Versions-3A3A3A?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/kimhwanggyeom/kimhwanggyeom/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
